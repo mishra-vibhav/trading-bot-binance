@@ -1,0 +1,10 @@
+2026-05-21 01:14:39 | INFO     | trading_bot.client | BinanceClient initialised (testnet: https://demo-fapi.binance.com)
+2026-05-21 01:14:39 | INFO     | trading_bot.orders | Market order request: BUY BTCUSDT qty=0.001
+2026-05-21 01:18:55 | INFO     | trading_bot.cli | CLI invocation → symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=80000.0 stop_price=None
+2026-05-21 01:18:55 | INFO     | trading_bot.client | BinanceClient initialised (testnet: https://demo-fapi.binance.com)
+2026-05-21 01:18:55 | INFO     | trading_bot.orders | Limit order request: SELL BTCUSDT qty=0.001 @ price=80000.0 TIF=GTC
+2026-05-21 01:18:55 | INFO     | trading_bot.client | Placing order → symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=80000.0
+2026-05-21 01:18:55 | DEBUG    | trading_bot.client | → POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 80000.0, 'timeInForce': 'GTC', 'timestamp': 1779306535605, 'recvWindow': 5000, 'signature': 'e4e150265aba822e8407788511aad8be984a82b434fb6b7a8da81d765f2b4686'}
+2026-05-21 01:18:56 | DEBUG    | trading_bot.client | ← HTTP 200 | body: {"orderId":13169411279,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"jMQowpJvKAjj6CnSVZK501","price":"80000.00","avgPrice":"0.00","origQty":"0.0010","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"up
+2026-05-21 01:18:56 | INFO     | trading_bot.client | Order placed successfully → orderId=13169411279 status=NEW
+2026-05-21 01:18:56 | INFO     | trading_bot.cli | Order completed → orderId=13169411279
